@@ -100,7 +100,7 @@ const PROJECTS: ProjectItem[] = [
     category: 'ecommerce',
     image: '/website/4.webp',
     code: 'SmartTeam_Egypt',
-    title: 'موكات للمنازل الذكية
+    title: 'موكات للمنازل الذكية',
     link: 'https://smartteameg.pages.dev',
     cta: 'زيارة الموقع',
   },
