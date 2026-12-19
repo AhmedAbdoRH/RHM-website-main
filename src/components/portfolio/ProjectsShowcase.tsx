@@ -100,9 +100,17 @@ const PROJECTS: ProjectItem[] = [
     category: 'ecommerce',
     image: '/website/4.webp',
     code: 'SmartTeam_Egypt',
-    title: 'موكات للمنازل الذكية',
+    title: 'موكات للمنازل الذكية
     link: 'https://smartteameg.pages.dev',
     cta: 'زيارة الموقع',
+  },
+  {
+    category: 'ecommerce',
+    image: '/website/fasel.webp',
+    code: 'Fasel_Platform',
+    title: 'منصة فاصل للتجارة الإلكترونية',
+    link: 'https://fassel.pages.dev',
+    cta: 'زيارة المنصة',
   },
   // ── Websites ──
   {
